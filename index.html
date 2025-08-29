@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRINDHA V | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 20px;
+    }
+    .project {
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 10px;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 6px 12px;
+      margin: 5px 0;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+    }
+    .theme-toggle {
+      cursor: pointer;
+      position: absolute;
+      right: 20px;
+      top: 20px;
+    }
+    .dark-mode {
+      background: #121212;
+      color: #eee;
+    }
+    .dark-mode header,
+    .dark-mode footer {
+      background: #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="theme-toggle" onclick="toggleTheme()">🌙</div>
+  <header>
+    <h1>BRINDHA V</h1>
+    <p>Web Developer | Designer | Programmer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm BRINDHA V, a passionate web developer creating clean and responsive websites. I love coding, design, and building interactive experiences.</p>
+    <a class="btn" href="#" target="_blank">Resume</a>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Project One</h3>
+      <p>Short description of your project. Explain what you built and what technologies you used.</p>
+      <a class="btn" href="#" target="_blank">Live</a>
+      <a class="btn" href="#" target="_blank">Code</a>
+    </div>
+    <div class="project">
+      <h3>Project Two</h3>
+      <p>Another project description. Highlight your contribution and tools used.</p>
+      <a class="btn" href="#" target="_blank">Live</a>
+      <a class="btn" href="#" target="_blank">Code</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Get in touch with me:</p>
+    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 BRINDHA V</p>
+  </footer>
+
+  <script>
+    function toggleTheme(){
+      document.body.classList.toggle('dark-mode');
+      document.querySelector('.theme-toggle').textContent =
+        document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+    }
+  </script>
+</body>
+</html>
